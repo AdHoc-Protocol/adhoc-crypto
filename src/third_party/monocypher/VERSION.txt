@@ -1,0 +1,2 @@
+Monocypher 4.0.2 (git 0d85f98, tag 4.0.2) from https://github.com/LoupVaillant/Monocypher: monocypher.c, monocypher.h, optional/monocypher-ed25519.{c,h}, LICENCE.md. Unmodified.
+Dual licence BSD-2-Clause OR CC0-1.0. adhoc-crypto uses its X25519, ChaCha20, Poly1305, SHA-512 and the building blocks of EdDSA ( crypto_eddsa_* ); its BLAKE2b and EdDSA with BLAKE2b are not called.

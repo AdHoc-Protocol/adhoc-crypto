@@ -1,0 +1,9 @@
+adhoc-crypto
+Copyright Chikirev Sirguy, Unirail Group.
+
+This product statically links BoringSSL (https://boringssl.googlesource.com/boringssl),
+under its own licenses: Apache License 2.0, ISC and the OpenSSL and SSLeay licenses. See LICENSE
+in the BoringSSL source tree.
+
+The static builds for a microcontroller (scripts/static.sh) include Monocypher 4.0.2 (https://monocypher.org), under the 2-clause BSD license or CC0,
+at src/third_party/monocypher; its licence is there.
